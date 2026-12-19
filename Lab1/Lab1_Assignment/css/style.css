@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  background: #3b3b3b;
+  color: #e5e5e5;
+}
+
+header {
+  background: #3a415a;
+  color: #e5e5e5;
+  padding: 20px 30px;
+  border-bottom: 4px solid #272e45;
+}
+
+header h1 {
+  color: #e8edf5;
+  margin: 0 0 10px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #8bb4cc;
+  text-decoration: underline;
+}
+
+main {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+main h2 {
+  color: #8bb4cc;
+  margin-top: 0;
+}
+
+.card {
+  background: #222222;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.about-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #8bb4cc;
+}
+
+.about-text {
+  flex: 1 1 250px;
+}
+
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.project-card {
+  flex: 1 1 360px;
+  margin-bottom: 0;
+}
+
+.project-card h3 {
+  color: #8bb4cc;
+  margin-top: 0;
+}
+
+.tag {
+  color: #a8a8a8;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+fieldset {
+  position: relative;
+  margin-top: 40px;
+  background: #222222;
+  border: 1px solid #4d4d4d;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+legend {
+  position: absolute;
+  top: -32px;
+  left: 0;
+  font-weight: bold;
+  color: #8bb4cc;
+  padding: 0;
+}
+
+fieldset label:first-of-type {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #525252;
+  border-radius: 5px;
+  font: inherit;
+  background: #181818;
+  color: #e5e5e5;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #8c8c8c;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #8bb4cc;
+  outline-offset: 1px;
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 22px;
+  background: #35445e;
+  color: #f0f0f0;
+  border: 0;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #46597a;
+}
+
+footer {
+  text-align: center;
+  color: #a8a8a8;
+  padding: 20px;
+  font-size: 14px;
+}

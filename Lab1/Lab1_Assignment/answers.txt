@@ -1,0 +1,8 @@
+a) Why did you use article (or section) for your projects?
+ans: I used article for each project because every project card is self-contained content that makes sense on its own, even outside the page.
+
+b) A CSS rule is not working. Name two possible reasons.
+ans: A CSS rule might not work because of a typo in the selector or property name (or missing semicolon), or because another rule with higher priority or coming later is overriding it.
+
+c) What does box-sizing: border-box do?
+ans: box-sizing: border-box includes an element's padding and border inside its declared width and height so the box does not unexpectedly expand.
